@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-11-30T17:57:43Z",
- "valid_until": "2026-12-01T08:57:43Z",
+ "generated_at": "2026-12-01T17:52:49Z",
+ "valid_until": "2026-12-02T08:52:49Z",
  "status": "degraded",
  "market": {
   "regime": "sideways",
@@ -14,13 +14,13 @@
   },
   "sentiment": 0,
   "themes": [
-   "marktdata onvolledig (15–18 dagcandles)",
+   "marktdata onvolledig (16–19 dagcandles)",
    "record ETF-uitstroom november",
-   "USD1 kort gedepegd (hersteld)",
-   "Fear & Greed extreme angst",
-   "ISM/JOLTS 1 dec, Fed-blackout"
+   "negen dagen ETF-uitstroom op rij",
+   "Fed-renteverhoging 9 dec ingeprijsd",
+   "10-jaarsrente VS rond 5%"
   ],
-  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 15–18 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC rond $59.000–60.000 bij recorduitstroom uit spot-ETF's in november en extreme angst; stablecoin USD1 zakte zaterdag kort naar $0,94 maar herstelde. Dinsdag 15:00 UTC ISM-industrie en JOLTS; Fed in blackout tot 10 dec."
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 16–19 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC herstelde dinsdag naar ruim $60.000 na een daling van ca. 22% in november; spot-BTC-ETF's hadden op 30 nov hun negende uitstroomdag op rij en in november een record van $6,2 mrd. Markt prijst een Fed-renteverhoging op 9 dec in."
  },
  "assets": {
   "BTC_USD": {
@@ -30,10 +30,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 18 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 16 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 18
+    "candles_daily": 16
    }
   },
   "ETH_USD": {
@@ -43,10 +43,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 15 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 16 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 15
+    "candles_daily": 16
    }
   },
   "SOL_USD": {
@@ -56,10 +56,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 15 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 19 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 15
+    "candles_daily": 19
    }
   },
   "XRP_USD": {
@@ -69,10 +69,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 18 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 19 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 18
+    "candles_daily": 19
    }
   },
   "ADA_USD": {
@@ -82,10 +82,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 18 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 16 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 18
+    "candles_daily": 16
    }
   },
   "DOGE_USD": {
@@ -95,10 +95,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 15 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 16 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 15
+    "candles_daily": 16
    }
   },
   "LINK_USD": {
@@ -108,10 +108,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 18 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 19 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 18
+    "candles_daily": 19
    }
   },
   "AVAX_USD": {
@@ -121,47 +121,18 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 15 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Crypto.com-connector gaf maar 19 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 15
+    "candles_daily": 19
    }
   }
  },
- "events": [
-  {
-   "time_utc": "2026-11-30T21:00:00Z",
-   "title": "MSCI verwijdert Strategy (MSTR) uit Global Standard-indexen bij Amerikaanse slotbel",
-   "importance": "medium",
-   "assets": [
-    "BTC_USD"
-   ],
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026"
-  },
-  {
-   "time_utc": "2026-12-01T15:00:00Z",
-   "title": "VS: ISM Manufacturing PMI (nov) en JOLTS-vacatures",
-   "importance": "high",
-   "assets": [
-    "ALL"
-   ],
-   "source": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-11-30"
-  }
- ],
- "chaos_windows": [
-  {
-   "start_utc": "2026-12-01T14:00:00Z",
-   "end_utc": "2026-12-01T17:00:00Z",
-   "assets": [
-    "ALL"
-   ],
-   "reason": "ISM Manufacturing PMI en JOLTS (VS) om 15:00 UTC"
-  }
- ],
+ "events": [],
+ "chaos_windows": [],
  "sources": [
   "https://exchange.crypto.com",
-  "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
-  "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-11-30-crypto-briefing",
-  "https://heygotrade.com/en/news/weekly-economic-outlook-2026-11-30"
+  "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-1-dec-2026/",
+  "https://liqwall.com/news/2026-12-01"
  ]
 }
