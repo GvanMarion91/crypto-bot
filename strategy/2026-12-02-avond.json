@@ -1,0 +1,169 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-02T17:52:46Z",
+ "valid_until": "2026-12-03T08:52:46Z",
+ "status": "degraded",
+ "market": {
+  "regime": "sideways",
+  "confidence": 0,
+  "risk_level": "high",
+  "breadth": {
+   "bull": 0,
+   "bear": 0,
+   "sideways": 8
+  },
+  "sentiment": 0,
+  "themes": [
+   "marktdata onvolledig (17–20 dagcandles)",
+   "tien dagen ETF-uitstroom op rij",
+   "Fed-renteverhoging 9 dec ingeprijsd",
+   "Fear & Greed 12 (extreme angst)",
+   "nasleep Binance-hack, buit deels onbewogen"
+  ],
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 17–20 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC schommelt rond $60.000; spot-BTC-ETF's hadden tien dagen uitstroom op rij en de Fed-renteverhoging van 9 dec is grotendeels ingeprijsd. Morgen ISM-diensten (15:00 UTC) en jobless claims (13:30 UTC)."
+ },
+ "assets": {
+  "BTC_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 17
+   }
+  },
+  "ETH_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  },
+  "SOL_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  },
+  "XRP_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  },
+  "ADA_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  },
+  "DOGE_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 17
+   }
+  },
+  "LINK_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 17
+   }
+  },
+  "AVAX_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 17
+   }
+  }
+ },
+ "events": [
+  {
+   "time_utc": "2026-12-03T13:30:00Z",
+   "title": "VS wekelijkse jobless claims",
+   "importance": "medium",
+   "assets": [
+    "ALL"
+   ],
+   "source": "https://finwire.io/news/stock-markets-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026"
+  },
+  {
+   "time_utc": "2026-12-03T15:00:00Z",
+   "title": "VS ISM-dienstenindex november (incl. prijscomponent)",
+   "importance": "high",
+   "assets": [
+    "ALL"
+   ],
+   "source": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
+  }
+ ],
+ "chaos_windows": [
+  {
+   "start_utc": "2026-12-03T14:00:00Z",
+   "end_utc": "2026-12-03T17:00:00Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "VS ISM-dienstenindex 15:00 UTC, gevoelig voor Fed-renteverwachting"
+  }
+ ],
+ "sources": [
+  "https://exchange.crypto.com",
+  "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows",
+  "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
+  "https://finwire.io/news/stock-markets-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026",
+  "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies",
+  "https://crypto.news/binance-starts-recovering-frozen-funds-from-6-34-billion-hack-with-bitgo/"
+ ]
+}
