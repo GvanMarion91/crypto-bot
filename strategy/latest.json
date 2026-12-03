@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-02T17:52:46Z",
- "valid_until": "2026-12-03T08:52:46Z",
+ "generated_at": "2026-12-03T17:52:16Z",
+ "valid_until": "2026-12-04T08:52:16Z",
  "status": "degraded",
  "market": {
   "regime": "sideways",
@@ -14,156 +14,155 @@
   },
   "sentiment": 0,
   "themes": [
-   "marktdata onvolledig (17–20 dagcandles)",
-   "tien dagen ETF-uitstroom op rij",
-   "Fed-renteverhoging 9 dec ingeprijsd",
-   "Fear & Greed 12 (extreme angst)",
-   "nasleep Binance-hack, buit deels onbewogen"
+   "marktdata onvolledig (18–21 dagcandles)",
+   "BTC grootste dagdaling sinds FTX",
+   "liquidaties ca. $2 mrd (24u)",
+   "NSA-advies post-quantum cryptografie",
+   "VS banenrapport 4 dec 13:30 UTC"
   ],
-  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 17–20 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC schommelt rond $60.000; spot-BTC-ETF's hadden tien dagen uitstroom op rij en de Fed-renteverhoging van 9 dec is grotendeels ingeprijsd. Morgen ISM-diensten (15:00 UTC) en jobless claims (13:30 UTC)."
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 18–21 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC zakte op 3 dec naar ca. $52.000 (laagste sinds aug 2024) na een NSA-advies over post-quantum cryptografie, met ca. $2 mrd aan liquidaties. Morgen 13:30 UTC het Amerikaanse banenrapport; Fed-besluit 8–9 dec."
  },
  "assets": {
   "BTC_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 18 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 17
+    "candles_daily": 18
    }
   },
   "ETH_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 18 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 18
    }
   },
   "SOL_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 21
    }
   },
   "XRP_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 21
    }
   },
   "ADA_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 20 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 21
    }
   },
   "DOGE_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 17
+    "candles_daily": 21
    }
   },
   "LINK_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 18 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 17
+    "candles_daily": 18
    }
   },
   "AVAX_USD": {
    "regime": "sideways",
    "trend_strength": 0,
    "volatility": "high",
-   "risk_level": "high",
+   "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Crypto.com-connector gaf maar 17 dagcandles (min. 30 nodig); regime niet berekend, niet handelen.",
+   "notes": "Slechts 18 dagcandles (min. 30); regime niet berekend, plus lopende crypto-crash 3 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 17
+    "candles_daily": 18
    }
   }
  },
  "events": [
   {
-   "time_utc": "2026-12-03T13:30:00Z",
-   "title": "VS wekelijkse jobless claims",
-   "importance": "medium",
-   "assets": [
-    "ALL"
-   ],
-   "source": "https://finwire.io/news/stock-markets-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026"
-  },
-  {
-   "time_utc": "2026-12-03T15:00:00Z",
-   "title": "VS ISM-dienstenindex november (incl. prijscomponent)",
+   "time_utc": "2026-12-04T13:30:00Z",
+   "title": "VS banenrapport november (Employment Situation)",
    "importance": "high",
    "assets": [
     "ALL"
    ],
-   "source": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
   }
  ],
  "chaos_windows": [
   {
-   "start_utc": "2026-12-03T14:00:00Z",
-   "end_utc": "2026-12-03T17:00:00Z",
+   "start_utc": "2026-12-03T17:52:16Z",
+   "end_utc": "2026-12-03T23:52:16Z",
    "assets": [
     "ALL"
    ],
-   "reason": "VS ISM-dienstenindex 15:00 UTC, gevoelig voor Fed-renteverwachting"
+   "reason": "Lopende crypto-crash en liquidatiegolf (BTC −10–14% op 3 dec)"
+  },
+  {
+   "start_utc": "2026-12-04T12:30:00Z",
+   "end_utc": "2026-12-04T15:30:00Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "VS banenrapport 13:30 UTC, gevoelig voor Fed-renteverwachting"
   }
  ],
  "sources": [
   "https://exchange.crypto.com",
-  "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows",
-  "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026",
-  "https://finwire.io/news/stock-markets-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026",
-  "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies",
-  "https://crypto.news/binance-starts-recovering-frozen-funds-from-6-34-billion-hack-with-bitgo/"
+  "https://cryptobriefing.com/bitcoin-biggest-one-day-drop-since-ftx/",
+  "https://coinpaper.com/39808/crypto-liquidations-top-2-billion-as-bitcoin-crashes-to-a-two-year-low",
+  "https://cryptoticker.io/en/bitcoin-crash-reasons-nsa-quantum-52000/",
+  "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+  "https://www.regardsofwallstreet.com/news/november-jobs-report-2026-december-4-date-forecast"
  ]
 }
