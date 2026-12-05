@@ -1,0 +1,148 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-05T05:58:26Z",
+ "valid_until": "2026-12-05T20:58:26Z",
+ "status": "degraded",
+ "market": {
+  "regime": "sideways",
+  "confidence": 0,
+  "risk_level": "high",
+  "breadth": {
+   "bull": 0,
+   "bear": 0,
+   "sideways": 8
+  },
+  "sentiment": 0,
+  "themes": [
+   "marktdata onvolledig (20–23 dagcandles)",
+   "crash 4 dec: BTC laag $41.666, $3,6 mld liquidaties",
+   "ETF-uitstroom ($715,6 mln op 3 dec)",
+   "Fear & Greed-index 6 (extreme angst)",
+   "Fed-besluit 9 dec, renteverhoging verwacht"
+  ],
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 20–23 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC zakte op 4 dec tot $41.666 (Bitstamp) met $3,62 mld aan liquidaties in 24 uur, na een banenverlies in november, ETF-uitstroom en post-quantum-zorgen. Dun weekendvolume; Fed-besluit 9 dec 19:00 UTC."
+ },
+ "assets": {
+  "BTC_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  },
+  "ETH_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  },
+  "SOL_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  },
+  "XRP_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  },
+  "ADA_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  },
+  "DOGE_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  },
+  "LINK_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  },
+  "AVAX_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 20
+   }
+  }
+ },
+ "events": [],
+ "chaos_windows": [
+  {
+   "start_utc": "2026-12-05T05:58:26Z",
+   "end_utc": "2026-12-05T11:58:26Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "Nasleep crash 4 dec ($3,6 mld liquidaties), extreme angst en dun weekendvolume"
+  }
+ ],
+ "sources": [
+  "https://exchange.crypto.com",
+  "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
+  "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
+  "https://tokenomist.ai/research/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2"
+ ]
+}

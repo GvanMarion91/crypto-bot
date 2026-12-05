@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-04T05:58:26Z",
- "valid_until": "2026-12-04T20:58:26Z",
+ "generated_at": "2026-12-05T05:58:26Z",
+ "valid_until": "2026-12-05T20:58:26Z",
  "status": "degraded",
  "market": {
   "regime": "sideways",
@@ -14,13 +14,13 @@
   },
   "sentiment": 0,
   "themes": [
-   "marktdata onvolledig (19–22 dagcandles)",
-   "nasleep crash 3 dec (BTC 2-jaarsdieptepunt)",
-   "post-quantum-waarschuwing NSA",
-   "VS banenrapport 4 dec 13:30 UTC",
-   "Fed-besluit 9 dec, renteverhoging ingeprijsd"
+   "marktdata onvolledig (20–23 dagcandles)",
+   "crash 4 dec: BTC laag $41.666, $3,6 mld liquidaties",
+   "ETF-uitstroom ($715,6 mln op 3 dec)",
+   "Fear & Greed-index 6 (extreme angst)",
+   "Fed-besluit 9 dec, renteverhoging verwacht"
   ],
-  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 19–22 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC zakte op 3 dec ca. 14% tot rond $50.800 (twee-jaarsdieptepunt) na post-quantum-waarschuwingen van de NSA. Vandaag 13:30 UTC het Amerikaanse banenrapport; Fed-besluit 9 dec 19:00 UTC."
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 20–23 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC zakte op 4 dec tot $41.666 (Bitstamp) met $3,62 mld aan liquidaties in 24 uur, na een banenverlies in november, ETF-uitstroom en post-quantum-zorgen. Dun weekendvolume; Fed-besluit 9 dec 19:00 UTC."
  },
  "assets": {
   "BTC_USD": {
@@ -30,10 +30,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 19 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 19
+    "candles_daily": 23
    }
   },
   "ETH_USD": {
@@ -43,10 +43,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 22 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 22
+    "candles_daily": 20
    }
   },
   "SOL_USD": {
@@ -56,10 +56,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 19 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 19
+    "candles_daily": 23
    }
   },
   "XRP_USD": {
@@ -69,10 +69,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 19 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 19
+    "candles_daily": 20
    }
   },
   "ADA_USD": {
@@ -82,10 +82,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 22 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 22
+    "candles_daily": 23
    }
   },
   "DOGE_USD": {
@@ -95,10 +95,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 22 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 22
+    "candles_daily": 23
    }
   },
   "LINK_USD": {
@@ -108,10 +108,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 19 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 19
+    "candles_daily": 20
    }
   },
   "AVAX_USD": {
@@ -121,48 +121,28 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 19 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3 dec: niet handelen.",
+   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 19
+    "candles_daily": 20
    }
   }
  },
- "events": [
-  {
-   "time_utc": "2026-12-04T13:30:00Z",
-   "title": "VS banenrapport november (nonfarm payrolls, werkloosheid)",
-   "importance": "high",
-   "assets": [
-    "ALL"
-   ],
-   "source": "https://thecryptodesk.substack.com/p/the-crypto-desk-thursday-3-december"
-  }
- ],
+ "events": [],
  "chaos_windows": [
   {
-   "start_utc": "2026-12-04T05:58:26Z",
-   "end_utc": "2026-12-04T11:58:26Z",
+   "start_utc": "2026-12-05T05:58:26Z",
+   "end_utc": "2026-12-05T11:58:26Z",
    "assets": [
     "ALL"
    ],
-   "reason": "Nasleep crash 3 dec: BTC rond twee-jaarsdieptepunt, verhoogde volatiliteit"
-  },
-  {
-   "start_utc": "2026-12-04T12:30:00Z",
-   "end_utc": "2026-12-04T15:30:00Z",
-   "assets": [
-    "ALL"
-   ],
-   "reason": "VS banenrapport 13:30 UTC, gevoelig voor Fed-renteverwachting"
+   "reason": "Nasleep crash 4 dec ($3,6 mld liquidaties), extreme angst en dun weekendvolume"
   }
  ],
  "sources": [
   "https://exchange.crypto.com",
-  "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
-  "https://thecryptodesk.substack.com/p/the-crypto-desk-thursday-3-december",
-  "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview",
-  "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/",
-  "https://cryptobriefing.com/coinbase-exchange-system-upgrade-december-5/"
+  "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
+  "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
+  "https://tokenomist.ai/research/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2"
  ]
 }
