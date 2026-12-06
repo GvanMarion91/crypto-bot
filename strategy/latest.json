@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-05T05:58:26Z",
- "valid_until": "2026-12-05T20:58:26Z",
+ "generated_at": "2026-12-06T05:53:38Z",
+ "valid_until": "2026-12-06T20:53:38Z",
  "status": "degraded",
  "market": {
   "regime": "sideways",
@@ -14,13 +14,13 @@
   },
   "sentiment": 0,
   "themes": [
-   "marktdata onvolledig (20–23 dagcandles)",
-   "crash 4 dec: BTC laag $41.666, $3,6 mld liquidaties",
-   "ETF-uitstroom ($715,6 mln op 3 dec)",
-   "Fear & Greed-index 6 (extreme angst)",
-   "Fed-besluit 9 dec, renteverhoging verwacht"
+   "marktdata onvolledig (21–24 dagcandles)",
+   "crash 3–5 dec: BTC-laag ~$41.400, >$4 mld liquidaties",
+   "ETF-uitstroom BTC ~$1,8 mld in week tot 4 dec",
+   "encryptie/quantum-zorgen (deels getemperd)",
+   "Fed-besluit 9 dec, CPI 10 dec"
   ],
-  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 20–23 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC zakte op 4 dec tot $41.666 (Bitstamp) met $3,62 mld aan liquidaties in 24 uur, na een banenverlies in november, ETF-uitstroom en post-quantum-zorgen. Dun weekendvolume; Fed-besluit 9 dec 19:00 UTC."
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 21–24 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. Na een crash (BTC ~-25% op weekbasis, laag rond $41.400, >$4 mld liquidaties) herstelde BTC zaterdag deels nadat OpenAI en Anthropic encryptiezorgen temperden. Komende week Fed-besluit (9 dec) en VS-CPI (10 dec)."
  },
  "assets": {
   "BTC_USD": {
@@ -30,10 +30,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 21
    }
   },
   "ETH_USD": {
@@ -43,10 +43,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 21
    }
   },
   "SOL_USD": {
@@ -56,10 +56,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 21
    }
   },
   "XRP_USD": {
@@ -69,10 +69,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 21
    }
   },
   "ADA_USD": {
@@ -82,10 +82,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 21 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 21
    }
   },
   "DOGE_USD": {
@@ -95,10 +95,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 24
    }
   },
   "LINK_USD": {
@@ -108,10 +108,10 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 24
    }
   },
   "AVAX_USD": {
@@ -121,28 +121,29 @@
    "risk_level": "extreme",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 20 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–4 dec: niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, plus nasleep crash 3–5 dec: niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 20
+    "candles_daily": 24
    }
   }
  },
  "events": [],
  "chaos_windows": [
   {
-   "start_utc": "2026-12-05T05:58:26Z",
-   "end_utc": "2026-12-05T11:58:26Z",
+   "start_utc": "2026-12-06T05:53:38Z",
+   "end_utc": "2026-12-06T11:53:38Z",
    "assets": [
     "ALL"
    ],
-   "reason": "Nasleep crash 4 dec ($3,6 mld liquidaties), extreme angst en dun weekendvolume"
+   "reason": "Nasleep crash 3–5 dec (>$4 mld liquidaties), extreme angst en dun weekendvolume"
   }
  ],
  "sources": [
   "https://exchange.crypto.com",
-  "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx",
-  "https://www.gncrypto.news/news/bitcoin-falls-41666-crypto-liquidations-3-62-billion/",
-  "https://tokenomist.ai/research/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2"
+  "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+  "https://crypto.news/bitcoin-etf-outflows-december-4-2026",
+  "https://thebostonreport.com/2026/12/05/bitcoin-rebounds-openai-anthropic-encryption-statement",
+  "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
  ]
 }
