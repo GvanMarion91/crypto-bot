@@ -1,0 +1,147 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-07T05:51:55Z",
+ "valid_until": "2026-12-07T20:51:55Z",
+ "status": "degraded",
+ "market": {
+  "regime": "sideways",
+  "confidence": 0,
+  "risk_level": "high",
+  "breadth": {
+   "bull": 0,
+   "bear": 0,
+   "sideways": 8
+  },
+  "sentiment": 0,
+  "themes": [
+   "marktdata onvolledig (22–25 dagcandles)",
+   "herstel na crash: BTC terug rond $47.000",
+   "Fear & Greed 8 (extreme angst)",
+   "quantum/cryptografie-zorgen",
+   "FOMC en VS-CPI later deze week"
+  ],
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 22–25 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC herstelde van onder $41.000 naar rond $47.000, maar de Fear & Greed-index staat op 8 (extreme angst). Later deze week FOMC-besluit en VS-CPI (nov)."
+ },
+ "assets": {
+  "BTC_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 22 dagcandles (min. 30); regime niet berekend, extreme angst na crash: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 22
+   }
+  },
+  "ETH_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 25 dagcandles (min. 30); plus EF-waarschuwing BN254-curve onveilig: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 25
+   }
+  },
+  "SOL_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 25 dagcandles (min. 30); regime niet berekend, extreme angst na crash: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 25
+   }
+  },
+  "XRP_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 22 dagcandles (min. 30); regime niet berekend, extreme angst na crash: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 22
+   }
+  },
+  "ADA_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 22 dagcandles (min. 30); regime niet berekend, extreme angst na crash: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 22
+   }
+  },
+  "DOGE_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 22 dagcandles (min. 30); regime niet berekend, extreme angst na crash: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 22
+   }
+  },
+  "LINK_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 25 dagcandles (min. 30); regime niet berekend, extreme angst na crash: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 25
+   }
+  },
+  "AVAX_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "extreme",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 25 dagcandles (min. 30); regime niet berekend, extreme angst na crash: niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 25
+   }
+  }
+ },
+ "events": [],
+ "chaos_windows": [
+  {
+   "start_utc": "2026-12-07T05:51:55Z",
+   "end_utc": "2026-12-07T11:51:55Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "Nasleep crash 3–5 dec, extreme angst (Fear & Greed 8) en onvolledige marktdata"
+  }
+ ],
+ "sources": [
+  "https://exchange.crypto.com",
+  "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026",
+  "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+ ]
+}
