@@ -1,0 +1,140 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-08T05:51:52Z",
+ "valid_until": "2026-12-08T20:51:52Z",
+ "status": "degraded",
+ "market": {
+  "regime": "sideways",
+  "confidence": 0,
+  "risk_level": "high",
+  "breadth": {
+   "bull": 0,
+   "bear": 0,
+   "sideways": 8
+  },
+  "sentiment": 0,
+  "themes": [
+   "marktdata onvolledig (23–26 dagcandles)",
+   "Fear & Greed 7 (extreme angst)",
+   "spot-BTC-ETF's $1,8 mld uitstroom vorige week",
+   "FOMC-besluit 9 dec 19:00 UTC",
+   "VS-CPI (nov) 10 dec"
+  ],
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 23–26 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC rond $47.500 na de crash van 3–5 dec, Fear & Greed op 7 en zware ETF-uitstroom. FOMC-besluit woensdagavond (buiten dit venster), VS-CPI donderdag."
+ },
+ "assets": {
+  "BTC_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 26
+   }
+  },
+  "ETH_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 26
+   }
+  },
+  "SOL_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 26
+   }
+  },
+  "XRP_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  },
+  "ADA_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  },
+  "DOGE_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  },
+  "LINK_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 26
+   }
+  },
+  "AVAX_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 23
+   }
+  }
+ },
+ "events": [],
+ "chaos_windows": [],
+ "sources": [
+  "https://exchange.crypto.com",
+  "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US",
+  "https://www.federalreserve.gov/newsevents/2026-december.htm",
+  "https://tradingeconomics.com/articles/12042026175734.htm",
+  "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+ ]
+}
