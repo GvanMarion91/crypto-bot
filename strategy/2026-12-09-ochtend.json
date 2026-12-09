@@ -1,0 +1,176 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-09T05:52:45Z",
+ "valid_until": "2026-12-09T20:52:45Z",
+ "status": "degraded",
+ "market": {
+  "regime": "sideways",
+  "confidence": 0,
+  "risk_level": "high",
+  "breadth": {
+   "bull": 0,
+   "bear": 0,
+   "sideways": 8
+  },
+  "sentiment": 0,
+  "themes": [
+   "marktdata onvolledig (24–27 dagcandles)",
+   "FOMC-besluit vandaag 19:00 UTC, renteverhoging verwacht",
+   "Fear & Greed 7 (extreme angst)",
+   "BN254-waarschuwing Ethereum Foundation",
+   "VS-CPI (nov) 10 dec 13:30 UTC"
+  ],
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 24–27 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC rond $47.000 na de crash van vorige week, Fear & Greed op 7. Vanavond 19:00 UTC Fed-besluit (een renteverhoging van 25 bp wordt verwacht), persconferentie 19:30 UTC."
+ },
+ "assets": {
+  "BTC_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 24
+   }
+  },
+  "ETH_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 24 dagcandles (min. 30); daarnaast EF-waarschuwing dat BN254 (zk-ecosysteem) onveilig is.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 24
+   }
+  },
+  "SOL_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 24
+   }
+  },
+  "XRP_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 27 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 27
+   }
+  },
+  "ADA_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 27 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 27
+   }
+  },
+  "DOGE_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 24
+   }
+  },
+  "LINK_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 24
+   }
+  },
+  "AVAX_USD": {
+   "regime": "sideways",
+   "trend_strength": 0,
+   "volatility": "high",
+   "risk_level": "high",
+   "confidence": 0,
+   "tradable": false,
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "indicators": {
+    "status": "insufficient_data",
+    "candles_daily": 24
+   }
+  }
+ },
+ "events": [
+  {
+   "time_utc": "2026-12-09T19:00:00Z",
+   "title": "FOMC-rentebesluit (renteverhoging 25 bp verwacht)",
+   "importance": "high",
+   "assets": [
+    "ALL"
+   ],
+   "source": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/"
+  },
+  {
+   "time_utc": "2026-12-09T19:30:00Z",
+   "title": "Persconferentie Fed-voorzitter na FOMC",
+   "importance": "high",
+   "assets": [
+    "ALL"
+   ],
+   "source": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-8-december"
+  }
+ ],
+ "chaos_windows": [
+  {
+   "start_utc": "2026-12-09T18:00:00Z",
+   "end_utc": "2026-12-09T21:00:00Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "FOMC-rentebesluit 19:00 UTC"
+  },
+  {
+   "start_utc": "2026-12-09T18:30:00Z",
+   "end_utc": "2026-12-09T21:30:00Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "Persconferentie Fed 19:30 UTC"
+  }
+ ],
+ "sources": [
+  "https://exchange.crypto.com",
+  "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-8-december",
+  "https://fedratecalc.com/fomc-meeting-schedule/december-2026/",
+  "https://za.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-4618523",
+  "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto"
+ ]
+}

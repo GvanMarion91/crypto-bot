@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-08T05:51:52Z",
- "valid_until": "2026-12-08T20:51:52Z",
+ "generated_at": "2026-12-09T05:52:45Z",
+ "valid_until": "2026-12-09T20:52:45Z",
  "status": "degraded",
  "market": {
   "regime": "sideways",
@@ -14,13 +14,13 @@
   },
   "sentiment": 0,
   "themes": [
-   "marktdata onvolledig (23–26 dagcandles)",
+   "marktdata onvolledig (24–27 dagcandles)",
+   "FOMC-besluit vandaag 19:00 UTC, renteverhoging verwacht",
    "Fear & Greed 7 (extreme angst)",
-   "spot-BTC-ETF's $1,8 mld uitstroom vorige week",
-   "FOMC-besluit 9 dec 19:00 UTC",
-   "VS-CPI (nov) 10 dec"
+   "BN254-waarschuwing Ethereum Foundation",
+   "VS-CPI (nov) 10 dec 13:30 UTC"
   ],
-  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 23–26 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC rond $47.500 na de crash van 3–5 dec, Fear & Greed op 7 en zware ETF-uitstroom. FOMC-besluit woensdagavond (buiten dit venster), VS-CPI donderdag."
+  "summary_nl": "Gedegradeerd: Crypto.com gaf per coin maar 24–27 dagcandles, te weinig voor regime.py; alle coins niet handelbaar. BTC rond $47.000 na de crash van vorige week, Fear & Greed op 7. Vanavond 19:00 UTC Fed-besluit (een renteverhoging van 25 bp wordt verwacht), persconferentie 19:30 UTC."
  },
  "assets": {
   "BTC_USD": {
@@ -30,10 +30,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 26
+    "candles_daily": 24
    }
   },
   "ETH_USD": {
@@ -43,10 +43,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); daarnaast EF-waarschuwing dat BN254 (zk-ecosysteem) onveilig is.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 26
+    "candles_daily": 24
    }
   },
   "SOL_USD": {
@@ -56,10 +56,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 26
+    "candles_daily": 24
    }
   },
   "XRP_USD": {
@@ -69,10 +69,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 27 dagcandles (min. 30); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 27
    }
   },
   "ADA_USD": {
@@ -82,10 +82,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 27 dagcandles (min. 30); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 27
    }
   },
   "DOGE_USD": {
@@ -95,10 +95,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 24
    }
   },
   "LINK_USD": {
@@ -108,10 +108,10 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 26 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 26
+    "candles_daily": 24
    }
   },
   "AVAX_USD": {
@@ -121,20 +121,56 @@
    "risk_level": "high",
    "confidence": 0,
    "tradable": false,
-   "notes": "Slechts 23 dagcandles (min. 30); regime niet berekend, niet handelen.",
+   "notes": "Slechts 24 dagcandles (min. 30); regime niet berekend, niet handelen.",
    "indicators": {
     "status": "insufficient_data",
-    "candles_daily": 23
+    "candles_daily": 24
    }
   }
  },
- "events": [],
- "chaos_windows": [],
+ "events": [
+  {
+   "time_utc": "2026-12-09T19:00:00Z",
+   "title": "FOMC-rentebesluit (renteverhoging 25 bp verwacht)",
+   "importance": "high",
+   "assets": [
+    "ALL"
+   ],
+   "source": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/"
+  },
+  {
+   "time_utc": "2026-12-09T19:30:00Z",
+   "title": "Persconferentie Fed-voorzitter na FOMC",
+   "importance": "high",
+   "assets": [
+    "ALL"
+   ],
+   "source": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-8-december"
+  }
+ ],
+ "chaos_windows": [
+  {
+   "start_utc": "2026-12-09T18:00:00Z",
+   "end_utc": "2026-12-09T21:00:00Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "FOMC-rentebesluit 19:00 UTC"
+  },
+  {
+   "start_utc": "2026-12-09T18:30:00Z",
+   "end_utc": "2026-12-09T21:30:00Z",
+   "assets": [
+    "ALL"
+   ],
+   "reason": "Persconferentie Fed 19:30 UTC"
+  }
+ ],
  "sources": [
   "https://exchange.crypto.com",
-  "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US",
-  "https://www.federalreserve.gov/newsevents/2026-december.htm",
-  "https://tradingeconomics.com/articles/12042026175734.htm",
-  "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+  "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-8-december",
+  "https://fedratecalc.com/fomc-meeting-schedule/december-2026/",
+  "https://za.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-4618523",
+  "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto"
  ]
 }
